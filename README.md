@@ -1,28 +1,28 @@
 <!-- Banner -->
 <h1 align="center">👋 Hi, I'm Charan B</h1>
-<h3 align="center">Software Developer | ML & DL Enthusiast | Cloud & Data Engineering Aspirant</h3>
+<h3 align="center">Software Developer | Devops | ML & DL Enthusiast | Cloud & Data Engineering Aspirant</h3>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200">
 </p>
 
 ---
 
 ## 🚀 **About Me**
 - 🎓 B.Tech in Computer Science & Engineering  
-- 🧠 Passionate about **Deep Learning, Machine Learning, AI, Cloud & Big Data**
-- ☁️ Skilled in **AWS, Kafka, Docker, Kubernetes, Streamlit, Flask**
-- 📊 Love building **real-time systems, dashboards, and ML models**
-- 💼 Actively seeking **Software Developer | Data Engineering | ML Engineering** roles  
+- 🧠 Passionate about **Deep Learning, Machine Learning, AI, Devops, Development, Cloud & Big Data**
+- ☁️ Skilled in **AWS, Kafka, Docker, Kubernetes, Streamlit,Python, Java, GCP, SpringBoot, Flask**
+- 📊 Love building **real-time systems, CI/CD pipelines,Data Analysis and dashboards, and ML models**
+- 💼 Actively seeking **Software Developer | Data Engineering | Devops Engineer | ML Engineering** roles  
 - ⚡ Fun Fact: I break things, then fix them better 😄  
-- 📫 Reach me at **charanb@example.com**
+- 📫 Reach me at **charanb901@gmail.com**
 
 ---
 
 ## 🛠️ **Tech Stack**
 ### 💻 Programming Languages  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,typescript" />
 </p>
 
 ### 🚀 Frameworks & Libraries  
@@ -42,45 +42,9 @@
 
 ### 🧰 Other Tools  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,postman,vscode,pycharm" />
+  <img src="https://skillicons.dev/icons?i=postman,vscode,pycharm" />
 </p>
 
----
-
-## 📌 **Highlighted Projects**
-
-### 🔴 **COVID-19 Real-Time Forecasting System**
-**Kafka + LSTM + Streamlit Dashboard**  
-- Streams live COVID data  
-- Predicts next-day cases using LSTM  
-- Real-time dashboard with auto-refresh  
-🛠️ Tech: Kafka, TensorFlow, Streamlit, Python  
-🔗 *[Repository Link](#)*  
-
----
-
-### 🤖 **Deepfake Video Detector**
-- Extracts frames + CNN/LSTM model  
-- Detects manipulated videos  
-🛠️ Tech: PyTorch, OpenCV, Flask  
-🔗 *[Repository Link](#)*  
-
----
-
-### 📷 **Indian Classical Dance Classification**
-- CNN model trained on Odissi, Kathak, Bharatanatyam, etc.  
-- Deployed with Streamlit  
-🛠️ Tech: TensorFlow, OpenCV  
-🔗 *[Repository Link](#)*  
-
----
-
-### 🧬 **Diabetes Risk Prediction (ML Project)**
-- Built ML classifier using ANN  
-🛠️ Tech: Pandas, Keras, Sklearn  
-🔗 *[Repository Link](#)*  
-
----
 
 ## 📊 **Stats & Activity**
 
@@ -106,9 +70,9 @@
 
 ## 🌐 **Connect With Me**
 <p align="left">
-<a href="https://linkedin.com/in/yourprofile"><img src="https://skillicons.dev/icons?i=linkedin" width="40"></a>
+<a href="https://www.linkedin.com/in/charan-b-aa29b725b"><img src="https://skillicons.dev/icons?i=linkedin" width="40"></a>
 <a href="mailto:charanb@example.com"><img src="https://skillicons.dev/icons?i=gmail" width="40"></a>
-<a href="https://github.com/charanb"><img src="https://skillicons.dev/icons?i=github" width="40"></a>
+<a href="https://github.com/Charan290403"><img src="https://skillicons.dev/icons?i=github" width="40"></a>
 </p>
 
 ---
