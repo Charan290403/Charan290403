@@ -71,7 +71,7 @@
 ## 🌐 **Connect With Me**
 <p align="left">
 <a href="https://www.linkedin.com/in/charan-b-aa29b725b"><img src="https://skillicons.dev/icons?i=linkedin" width="40"></a>
-<a href="mailto:charanb@example.com"><img src="https://skillicons.dev/icons?i=gmail" width="40"></a>
+<a href="mailto:charanb901@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40"></a>
 <a href="https://github.com/Charan290403"><img src="https://skillicons.dev/icons?i=github" width="40"></a>
 </p>
 
